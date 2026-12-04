@@ -39,7 +39,6 @@
   <project path="lineage/mirror" name="weirddroid1/mirror" groups="infra" revision="main" remote="aicp" />
   <project path="lineage/scripts" name="weirddroid1/scripts" groups="tools" remote="aicp" revision="main" />
   <project path="packages/apps/AicpExtras" name="weirddroid1/packages_apps_AicpExtras" remote="aicp" />
-  <project path="packages/apps/GameSpace" name="weirddroid1/packages_apps_GameSpace" remote="aicp" />
   <project path="packages/apps/LineageParts" name="weirddroid1/packages_apps_LineageParts" remote="aicp" />
   <project path="packages/apps/SetupWizard" name="weirddroid1/packages_apps_SetupWizard" remote="aicp" />
   <project path="packages/apps/TilesWallpaper" name="weirddroid1/packages_apps_TilesWallpaper" remote="aicp" />
@@ -48,7 +47,6 @@
   <project path="packages/overlays/Lineage" name="weirddroid1/packages_overlays_Lineage" remote="aicp" />
   <project path="packages/resources/deviceparts" name="weirddroid1/packages_resources_deviceparts" remote="aicp" />
   <project path="packages/resources/devicesettings" name="weirddroid1/packages_resources_devicesettings" remote="aicp" />
-  <project path="packages/services/OmniJaws" name="weirddroid1/packages_services_OmniJaws" remote="aicp" />
   <project path="prebuilts/tools-aicp" name="LineageOS/android_prebuilts_tools-lineage" clone-depth="1" />
   <project path="vendor/aicp" name="weirddroid1/vendor_aicp" remote="aicp" />
 
